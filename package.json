@@ -1,6 +1,6 @@
 {
   "name": "@tlslint/cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Passive CLI for TLS certificates, DNS posture (SPF/DMARC/CAA), security headers, and hybrid PQC (X25519MLKEM768) readiness",
   "type": "module",
   "license": "MIT",
